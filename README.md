@@ -56,6 +56,28 @@ conda activate example2-fracture
 See [environment.yml](environment.yml) for the pinned dependencies. GPU training requires a supported AMD GPU and host driver. The supplied environment is not an NVIDIA CUDA environment. CPU evaluation and a two-epoch CPU training smoke test on a small subset have been verified in the matching Python environment.
 
 
+## Example and Data
+
+The postprocessed datasets used for training, validation, and testing are organized under [Data/](Data/). If you want to start from the original simulation data instead, see [datareference.json](datareference.json) for the source references and download links. The Example 2 download link is still a placeholder. Download the original data and postprocess it yourself to match the split formats below before running the training script.
+
+Example 2 uses `120 × 120` RGB fracture fields, with 48 frames per trajectory. Place these files in `Data/data_example2/`:
+
+| File | Split | Cases |
+| --- | --- | ---: |
+| `example2_fracture_training.p` | Training | 320 |
+| `example2_fracture_validation.p` | Validation | 40 |
+| `example2_fracture_testing.p` | Held-out testing | 40 |
+
+Example 3 uses JHU two-inclusion `128 × 64` RGB fracture fields, with 30 frames per trajectory. Place these files in `Data/data_example3/`:
+
+| File | Split | Cases |
+| --- | --- | ---: |
+| `Example3_training.npz` | Training archive | 900 |
+| `Example3_validation.npz` | Validation | 50 |
+| `Example3_testing.npz` | Held-out testing | 50 |
+
+pGFINN requires a conditioning parameter vector for each case. When preparing your own datasets, keep those vectors in the same order as the trajectories and include them in each split (`param` in the Example 2 pickle files, `mu` in the Example 3 NPZ files). Keep a `parameters.json` alongside each dataset, following the [Example 2 parameter table](Data/data_example2/parameters.json) or the [Example 3 parameter table](Data/data_example3/parameters.json). These tables determine how many cases are selected from the training and validation splits; they do not replace the conditioning vectors stored in the data files. For Example 3, the table preserves the archived selection of the first 501 of the 900 training cases.
+
 ## Citation
 Please cite the paper when using this repository and cite the original data publications when using data from Examples 1 or 3. 
 
