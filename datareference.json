@@ -4,7 +4,7 @@
       "title": "Single-Inclusion Fracture with Geometry Variation",
       "source": "National Cheng Kung University",
       "simulation_software": "COMSOL Multiphysics",
-      "download_url": "[GOOGLE_DRIVE_LINK_EXAMPLE_2]",
+      "download_url": "https://drive.google.com/drive/folders/17aPSppWcC7iy5Zv7TcPqhv2SLjsB7TN9?usp=sharing",
       "destination": "Data/data_example2/",
       "files": {
         "training": "example2_fracture_training.p",
@@ -17,7 +17,7 @@
     "example_3": {
       "title": "Multiple-Inclusion Fracture with Varying Crack Initiation Locations",
       "source": "Johns Hopkins University",
-      "download_url": "[GOOGLE_DRIVE_LINK_EXAMPLE_3]",
+      "download_url": "https://drive.google.com/drive/folders/1h_Mfxj7j_OCaU4-1Ux1sJfvwYuOnjohM?usp=drive_link",
       "destination": "Data/data_example3/",
       "files": {
         "training": "Example3_training.npz",
@@ -25,7 +25,7 @@
         "testing": "Example3_testing.npz",
         "parameters": "parameters.json"
       },
-      "description": "Processed fracture dataset used in Numerical Example 3. The training archive contains 900 samples, of which the first 501 are used for training, along with 50 validation and 50 testing samples."
+      "description": "Processed fracture dataset used in Numerical Example 3. The training archive contains 900 samples, 800 for training along with 50 validation and 50 testing samples."
     }
   },
   "original_dataset_references": {
