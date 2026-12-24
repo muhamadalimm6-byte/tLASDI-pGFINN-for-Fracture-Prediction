@@ -43,6 +43,19 @@ This example studies crack propagation in a domain containing multiple inclusion
 
 The repository is intended to provide the source code, model configurations, and scripts associated with the numerical experiments. Refer to the files available in the repository for implementation details. To reproduce reported results, use the provided scripts in respective example folders. 
 
+
+## Requirements
+
+The reference environment uses Linux x86-64, Python 3.11.7, and PyTorch 2.9.0 built for AMD ROCm 6.3. From the repository root:
+
+```bash
+conda env create -f environment.yml
+conda activate example2-fracture
+```
+
+See [environment.yml](environment.yml) for the pinned dependencies. GPU training requires a supported AMD GPU and host driver. The supplied environment is not an NVIDIA CUDA environment. CPU evaluation and a two-epoch CPU training smoke test on a small subset have been verified in the matching Python environment.
+
+
 ## Citation
 Please cite the paper when using this repository and cite the original data publications when using data from Examples 1 or 3. 
 
