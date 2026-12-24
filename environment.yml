@@ -1,0 +1,22 @@
+# Create with: conda env create -f environment.yml
+# Matches the observed Linux x86-64 training environment (AMD ROCm, not NVIDIA CUDA).
+# GPU training requires a supported AMD GPU and host driver. PyTorch reports
+# HIP 6.3.42134-a9a80e791 for this ROCm 6.3 wheel.
+name: example2-fracture
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11.7
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/rocm6.3
+      - torch==2.9.0+rocm6.3
+      - pytorch-triton-rocm==3.5.0
+      - numpy==2.4.3
+      - scipy==1.17.1
+      - scikit-learn==1.8.0
+      - matplotlib==3.10.9
+      - pandas==3.0.2
+      - seaborn==0.13.2
+      - tqdm==4.67.3
