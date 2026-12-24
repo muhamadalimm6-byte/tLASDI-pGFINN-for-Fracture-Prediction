@@ -21,20 +21,22 @@ The availability and reuse terms of externally sourced datasets are determined b
 ### Example 1: Single-cavity fracture
 
 A square specimen containing a cavity and pre-existing short cracks is subjected to varying tensile boundary loading. The dataset originates from the previously published phase-field fracture study cited in Section 5.1 of the manuscript. The dataset contains a split of **800 training, 50 validation, and 50 testing samples**, with **45 snapshots per sample** on an **80 × 80** grid. **The data for this example are provided in data/example1.** Consult the cited source for original data availability and licensing.
-<img src="https://github.com/muhamadalimm6-byte/tLASDI-pGFINN-for-Fracture-Prediction/blob/main/fig/example1/example1_setup.png" alt="Problem Setup" width="300">
-<img src="https://github.com/muhamadalimm6-byte/tLASDI-pGFINN-for-Fracture-Prediction/blob/main/fig/example1/example1_soln.png" alt="Fracture Solution" width="300">
+
+<img src="https://github.com/muhamadalimm6-byte/tLASDI-pGFINN-for-Fracture-Prediction/blob/main/fig/example1/example1_setup.png" alt="Problem Setup" width="200">
+<img src="https://github.com/muhamadalimm6-byte/tLASDI-pGFINN-for-Fracture-Prediction/blob/main/fig/example1/example1_soln.png" alt="Fracture Solution" width="150">
 
 ### Example 2: Single-inclusion fracture
 
 A heterogeneous specimen with a single inclusion is simulated for varying inclusion positions and diameters. The resulting damage-field histories are used to study geometry-aware fracture prediction. The dataset contains **400 samples**, with **48 snapshots per sample** on an a **120 × 120** grid. **The FEM-generated data for this example are provided in data/example2. The COMSOL FEM simulation files and scripts are provided in data/example2/generation.**
-<img src="https://github.com/muhamadalimm6-byte/tLASDI-pGFINN-for-Fracture-Prediction/blob/main/fig/example2/example2_setup.png" alt="Problem Setup" width="300">
-<img src="https://github.com/muhamadalimm6-byte/tLASDI-pGFINN-for-Fracture-Prediction/blob/main/fig/example2/example2_soln.png" alt="Fracture Solution" width="300">
+
+<img src="https://github.com/muhamadalimm6-byte/tLASDI-pGFINN-for-Fracture-Prediction/blob/main/fig/example2/example2_setup.png" alt="Problem Setup" width="200">
+<img src="https://github.com/muhamadalimm6-byte/tLASDI-pGFINN-for-Fracture-Prediction/blob/main/fig/example2/example2_soln.jpg" alt="Fracture Solution" width="200">
 
 ### Example 3: Multiple-inclusion fracture
 
 This example studies crack propagation in a domain containing multiple inclusions, with a varying initial notch location. The dataset originates from the previously published study cited in Section 5.3 of the manuscript. The dataset contains **500 samples**, with **30 snapshots per sample** on a **128 × 64** grid. **The data for this example are provided in data/example3.** Consult the cited source for original data availability and licensing.
-<img src="https://github.com/muhamadalimm6-byte/tLASDI-pGFINN-for-Fracture-Prediction/blob/main/fig/example3/example3_setup.png" alt="Problem Setup" width="300">
-<img src="https://github.com/muhamadalimm6-byte/tLASDI-pGFINN-for-Fracture-Prediction/blob/main/fig/example3/example3_soln.png" alt="Fracture Solution" width="300">
+<img src="https://github.com/muhamadalimm6-byte/tLASDI-pGFINN-for-Fracture-Prediction/blob/main/fig/example3/example3_setup.jpg" alt="Problem Setup" width="100">
+<img src="https://github.com/muhamadalimm6-byte/tLASDI-pGFINN-for-Fracture-Prediction/blob/main/fig/example3/example3_soln.png" alt="Fracture Solution" width="100">
 
 ## Code and reproducibility
 
