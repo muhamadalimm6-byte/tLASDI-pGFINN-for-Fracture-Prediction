@@ -8,42 +8,42 @@ Thermodynamically Consistent Latent Dynamics Identification (tLaSDI) for paramet
 
 ## Numerical examples and data sources
 
-The manuscript considers three phase-field fracture examples. Refer to Section 5 of the manuscript for problem definitions, material properties, boundary conditions, and evaluation procedures.
+The paper considers three fracture examples. Refer to Section 5 of the paper for problem definitions, boundary conditions, and evaluation procedures.
 
 | Example | Problem | Data origin | Availability / documentation |
 | --- | --- | --- | --- |
-| **1** | Single-cavity fracture under varying external tensile tractions | Previously published phase-field simulation dataset described by **Hakimzadeh et al. (2025)**, cited in manuscript Section 5.1. | Link to be included. |
+| **1** | Single-cavity fracture under varying external tensile tractions | Previously published phase-field simulation dataset described by **Hakimzadeh et al. (2025)**, cited in paper Section 5.1. | Link to be included. |
 | **2** | Single-inclusion fracture with varying inclusion locations and diameters | Finite-element / phase-field fracture simulations generated for this study. | Associated data and input files are included in this repository. Please see below for more details. |
-| **3** | Multiple-inclusion fracture with varying crack initiation locations | Previously published dataset described by **Hakimzadeh et al. (2025)**, cited as the data source in manuscript Section 5.3. | Link to be included. |
+| **3** | Multiple-inclusion fracture with varying crack initiation locations | Previously published dataset described by **Hakimzadeh et al. (2025)**, cited as the data source in paper Section 5.3. | Link to be included. |
 
 The availability and reuse terms of externally sourced datasets are determined by their original providers. 
 
 ### Example 1: Single-cavity fracture
 
-A square specimen containing a cavity and pre-existing short cracks is subjected to varying tensile boundary loading. The dataset originates from the previously published phase-field fracture study cited in Section 5.1 of the manuscript. The dataset contains a split of **800 training, 50 validation, and 50 testing samples**, with **45 snapshots per sample** on an **80 × 80** grid. **The data for this example are provided in data/example1.** Consult the cited source for original data availability and licensing.
+A square specimen containing a cavity and pre-existing short cracks is subjected to varying tensile boundary loading. The dataset originates from the previously published phase-field fracture study cited in Section 5.1 of the paper. The dataset contains a split of **800 training, 50 validation, and 50 testing samples**, with **45 snapshots per sample** on an **80 × 80** grid. **The data for this example are provided in data/example1.** Consult the cited source for original data availability and licensing.
 
 <img src="https://github.com/muhamadalimm6-byte/tLASDI-pGFINN-for-Fracture-Prediction/blob/main/fig/example1/example1_setup.png" alt="Problem Setup" width="200">
-<img src="https://github.com/muhamadalimm6-byte/tLASDI-pGFINN-for-Fracture-Prediction/blob/main/fig/example1/example1_soln.png" alt="Fracture Solution" width="800">
+<img src="https://github.com/muhamadalimm6-byte/tLASDI-pGFINN-for-Fracture-Prediction/blob/main/fig/example1/example1_soln.png" alt="Fracture Solution" width="850">
 
 ### Example 2: Single-inclusion fracture
 
 A heterogeneous specimen with a single inclusion is simulated for varying inclusion positions and diameters. The resulting damage-field histories are used to study geometry-aware fracture prediction. The dataset contains **400 samples**, with **48 snapshots per sample** on an a **120 × 120** grid. **The FEM-generated data for this example are provided in data/example2. The COMSOL FEM simulation files and scripts are provided in data/example2/generation.**
 
 <img src="https://github.com/muhamadalimm6-byte/tLASDI-pGFINN-for-Fracture-Prediction/blob/main/fig/example2/example2_setup.png" alt="Problem Setup" width="200">
-<img src="https://github.com/muhamadalimm6-byte/tLASDI-pGFINN-for-Fracture-Prediction/blob/main/fig/example2/example2_soln.jpg" alt="Fracture Solution" width="800">
+<img src="https://github.com/muhamadalimm6-byte/tLASDI-pGFINN-for-Fracture-Prediction/blob/main/fig/example2/example2_soln.jpg" alt="Fracture Solution" width="850">
 
 ### Example 3: Multiple-inclusion fracture
 
-This example studies crack propagation in a domain containing multiple inclusions, with a varying initial notch location. The dataset originates from the previously published study cited in Section 5.3 of the manuscript. The dataset contains **500 samples**, with **30 snapshots per sample** on a **128 × 64** grid. **The data for this example are provided in data/example3.** Consult the cited source for original data availability and licensing.
+This example studies crack propagation in a domain containing multiple inclusions, with a varying initial notch location. The dataset originates from the previously published study cited in Section 5.3 of the paper. The dataset contains **500 samples**, with **30 snapshots per sample** on a **128 × 64** grid. **The data for this example are provided in data/example3.** Consult the cited source for original data availability and licensing.
 
 <img src="https://github.com/muhamadalimm6-byte/tLASDI-pGFINN-for-Fracture-Prediction/blob/main/fig/example3/example3_setup.jpg" alt="Problem Setup" width="150">
-<img src="https://github.com/muhamadalimm6-byte/tLASDI-pGFINN-for-Fracture-Prediction/blob/main/fig/example3/example3_soln.png" alt="Fracture Solution" width="800">
+<img src="https://github.com/muhamadalimm6-byte/tLASDI-pGFINN-for-Fracture-Prediction/blob/main/fig/example3/example3_soln.png" alt="Fracture Solution" width="850">
 
 ## Code and reproducibility
 
 The repository is intended to provide the source code, model configurations, and scripts associated with the numerical experiments. Refer to the files available in the repository for implementation details. To reproduce reported results, use the provided scripts in respective example folders. 
 
 ## Citation
-Please cite the manuscript when using this repository and cite the original data publications when using data from Examples 1 or 3. 
+Please cite the paper when using this repository and cite the original data publications when using data from Examples 1 or 3. 
 
 Muhamad Alim, Xiaolong He, Mei-Na Tsao, Chi-Hua Yu, and Jiun-Shyan Chen. *Thermodynamically Consistent Machine Learning for Fracture Prediction in Heterogeneous Materials*. https://arxiv.org/abs/2610.20614
