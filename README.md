@@ -56,28 +56,41 @@ conda activate example2-fracture
 See [environment.yml](environment.yml) for the pinned dependencies. GPU training requires a supported AMD GPU and host driver. The supplied environment is not an NVIDIA CUDA environment. CPU evaluation and a two-epoch CPU training smoke test on a small subset have been verified in the matching Python environment.
 
 
-## Example and Data
 
-The postprocessed datasets used for training, validation, and testing are organized under [Data/](Data/). If you want to start from the original simulation data instead, see [datareference.json](datareference.json) for the source references and download links. The Example 2 download link is still a placeholder. Download the original data and postprocess it yourself to match the split formats below before running the training script.
+## Dataset Preparation
 
-Example 2 uses `120 × 120` RGB fracture fields, with 48 frames per trajectory. Place these files in `Data/data_example2/`:
+Before training or evaluating the model, create the corresponding dataset directory in the repository root:
 
-| File | Split | Cases |
+- `Data/data_example2/` for Numerical Example 2.
+- `Data/data_example3/` for Numerical Example 3.
+
+Due to their large file sizes, the postprocessed datasets used in this study are hosted on Google Drive rather than included directly in this repository.
+
+Download the corresponding dataset files using the Google Drive links provided in [datareference.json](datareference.json) and place them in their respective directories, following the file structure described below.
+
+The provided datasets are ready for training and evaluation without additional preprocessing. The original dataset sources for Examples 1 and 3 are also documented in [datareference.json](datareference.json).
+
+### Example 2
+
+Example 2 uses `120 × 120` RGB fracture fields, with 48 frames per trajectory. Place the following files in `Data/data_example2/`:
+
+| File | Description | Cases |
 | --- | --- | ---: |
 | `example2_fracture_training.p` | Training | 320 |
 | `example2_fracture_validation.p` | Validation | 40 |
 | `example2_fracture_testing.p` | Held-out testing | 40 |
+| `parameters.json` | Parameter table | — |
 
-Example 3 uses JHU two-inclusion `128 × 64` RGB fracture fields, with 30 frames per trajectory. Place these files in `Data/data_example3/`:
+### Example 3
 
-| File | Split | Cases |
+Example 3 uses JHU two-inclusion `128 × 64` RGB fracture fields, with 30 frames per trajectory. Place the following files in `Data/data_example3/`:
+
+| File | Description | Cases |
 | --- | --- | ---: |
-| `Example3_training.npz` | Training archive | 900 |
+| `Example3_training.npz` | Training archive | 900 (501 used) |
 | `Example3_validation.npz` | Validation | 50 |
 | `Example3_testing.npz` | Held-out testing | 50 |
-
-pGFINN requires a conditioning parameter vector for each case. When preparing your own datasets, keep those vectors in the same order as the trajectories and include them in each split (`param` in the Example 2 pickle files, `mu` in the Example 3 NPZ files). Keep a `parameters.json` alongside each dataset, following the [Example 2 parameter table](Data/data_example2/parameters.json) or the [Example 3 parameter table](Data/data_example3/parameters.json). These tables determine how many cases are selected from the training and validation splits; they do not replace the conditioning vectors stored in the data files. For Example 3, the table preserves the archived selection of the first 501 of the 900 training cases.
-
+| `parameters.json` | Parameter table | — |
 
 
 ## Training
