@@ -61,6 +61,7 @@ See [environment.yml](environment.yml) for the pinned dependencies. GPU training
 
 Before training or evaluating the model, create the corresponding dataset directory in the repository root:
 
+-`Data/data_example1/` for Numerical Example 1
 - `Data/data_example2/` for Numerical Example 2.
 - `Data/data_example3/` for Numerical Example 3.
 
@@ -69,6 +70,8 @@ Due to their large file sizes, the postprocessed datasets used in this study are
 Download the corresponding dataset files using the Google Drive links provided in [datareference.json](datareference.json) and place them in their respective directories, following the file structure described below.
 
 The provided datasets are ready for training and evaluation without additional preprocessing. The original dataset sources for Examples 1 and 3 are also documented in [datareference.json](datareference.json).
+
+### Example 1
 
 ### Example 2
 
