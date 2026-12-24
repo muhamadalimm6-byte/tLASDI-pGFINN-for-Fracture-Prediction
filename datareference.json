@@ -1,34 +1,58 @@
 {
-  "example_1": {
-    "title": "Phase-Field Fracture Simulation Dataset: Hyperelastic Multi-Crack Response Under Loading and Unloading",
-    "source": "Johns Hopkins University",
-    "authors": [
-      "Maryam Hakimzadeh",
-      "Lori Graham-Brady",
-      "Somdatta Goswami"
-    ],
-    "year": 2025,
-    "github": "https://github.com/Centrum-IntelliPhysics/Benchmark-Data--Phase-field-fracture-in-hyperelastic-material",
-    "dataset_url": "https://doi.org/10.7281/T1XFF19O"
+  "processed_datasets": {
+    "example_2": {
+      "title": "Single-Inclusion Fracture with Geometry Variation",
+      "source": "National Cheng Kung University",
+      "simulation_software": "COMSOL Multiphysics",
+      "download_url": "[GOOGLE_DRIVE_LINK_EXAMPLE_2]",
+      "destination": "Data/data_example2/",
+      "files": {
+        "training": "example2_fracture_training.p",
+        "validation": "example2_fracture_validation.p",
+        "testing": "example2_fracture_testing.p",
+        "parameters": "parameters.json"
+      },
+      "description": "Processed fracture dataset used in Numerical Example 2, containing 320 training, 40 validation, and 40 testing samples."
+    },
+    "example_3": {
+      "title": "Multiple-Inclusion Fracture with Varying Crack Initiation Locations",
+      "source": "Johns Hopkins University",
+      "download_url": "[GOOGLE_DRIVE_LINK_EXAMPLE_3]",
+      "destination": "Data/data_example3/",
+      "files": {
+        "training": "Example3_training.npz",
+        "validation": "Example3_validation.npz",
+        "testing": "Example3_testing.npz",
+        "parameters": "parameters.json"
+      },
+      "description": "Processed fracture dataset used in Numerical Example 3. The training archive contains 900 samples, of which the first 501 are used for training, along with 50 validation and 50 testing samples."
+    }
   },
-  "example_2": {
-    "title": "Single-Inclusion Fracture with Geometry Variation",
-    "source": "National Cheng Kung University",
-    "simulation_software": "COMSOL Multiphysics",
-    "dataset_url": "[GOOGLE_DRIVE_LINK]",
-    "description": "Phase-field fracture dataset containing 400 samples with varying inclusion diameters and spatial locations."
-  },
-  "example_3": {
-    "title": "Crack Paths in Functionally Graded Plates: A Phase-Field Simulation Dataset",
-    "source": "Johns Hopkins University",
-    "authors": [
-      "Maryam Hakimzadeh",
-      "U. Meenu Krishnan",
-      "Lori Graham-Brady",
-      "Somdatta Goswami"
-    ],
-    "year": 2025,
-    "github": "https://github.com/Centrum-IntelliPhysics/Benchmark_Data_Phase_field_fracture_in_fgm",
-    "dataset_url": "https://doi.org/10.7281/T1RZFI3I"
+  "original_dataset_references": {
+    "example_1": {
+      "title": "Phase-Field Fracture Simulation Dataset: Hyperelastic Multi-Crack Response Under Loading and Unloading",
+      "source": "Johns Hopkins University",
+      "authors": [
+        "Maryam Hakimzadeh",
+        "Lori Graham-Brady",
+        "Somdatta Goswami"
+      ],
+      "year": 2025,
+      "github": "https://github.com/Centrum-IntelliPhysics/Benchmark-Data--Phase-field-fracture-in-hyperelastic-material",
+      "dataset_url": "https://doi.org/10.7281/T1XFF19O"
+    },
+    "example_3": {
+      "title": "Crack Paths in Functionally Graded Plates: A Phase-Field Simulation Dataset",
+      "source": "Johns Hopkins University",
+      "authors": [
+        "Maryam Hakimzadeh",
+        "U. Meenu Krishnan",
+        "Lori Graham-Brady",
+        "Somdatta Goswami"
+      ],
+      "year": 2025,
+      "github": "https://github.com/Centrum-IntelliPhysics/Benchmark_Data_Phase_field_fracture_in_fgm",
+      "dataset_url": "https://doi.org/10.7281/T1RZFI3I"
+    }
   }
 }
