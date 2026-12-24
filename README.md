@@ -61,7 +61,7 @@ See [environment.yml](environment.yml) for the pinned dependencies. GPU training
 
 Before training or evaluating the model, create the corresponding dataset directory in the repository root:
 
--`Data/data_example1/` for Numerical Example 1
+- `Data/data_example1/` for Numerical Example 1.
 - `Data/data_example2/` for Numerical Example 2.
 - `Data/data_example3/` for Numerical Example 3.
 
